@@ -34,37 +34,44 @@
 
   <g class="mono">
     <!-- 1 -->
-    <g class="stop" style="animation-delay:.4s">
-      <circle cx="120" cy="212" r="16" fill="#1f140b" stroke="#f97316"/>
-      <text x="120" y="217" font-size="11" font-weight="700" fill="#fb923c" text-anchor="middle">01</text>
-      <text x="104" y="150" font-size="11" letter-spacing="2" fill="#5b6b8c">JAN 2026</text>
-      <text x="104" y="174" font-size="14" font-weight="700" fill="#e6edf7">proyectos_actuariales_varios</text>
+    <g class="stop" style="animation-delay:.3s">
+      <circle cx="120" cy="212" r="16" fill="#16123a" stroke="#8b5cf6"/>
+      <text x="120" y="217" font-size="11" font-weight="700" fill="#a78bfa" text-anchor="middle">01</text>
+      <text x="104" y="148" font-size="11" letter-spacing="2" fill="#5b6b8c">JAN 2026</text>
+      <text x="104" y="172" font-size="13" font-weight="700" fill="#e6edf7">proyectos_actuariales_varios</text>
     </g>
     <!-- 2 -->
-    <g class="stop" style="animation-delay:1s">
-      <circle cx="440" cy="212" r="16" fill="#0b1730" stroke="#3b82f6"/>
-      <text x="440" y="217" font-size="11" font-weight="700" fill="#93c5fd" text-anchor="middle">02</text>
-      <text x="440" y="256" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">unsupervised-aml-clustering-kdd</text>
-      <text x="440" y="278" font-size="11" fill="#6b7fa6" text-anchor="middle">K-Means for AML detection</text>
-      <text x="440" y="302" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="middle">MAR 2026</text>
+    <g class="stop" style="animation-delay:.8s">
+      <circle cx="360" cy="212" r="16" fill="#0b1730" stroke="#3b82f6"/>
+      <text x="360" y="217" font-size="11" font-weight="700" fill="#93c5fd" text-anchor="middle">02</text>
+      <text x="360" y="256" font-size="13" font-weight="700" fill="#e6edf7" text-anchor="middle">blackscholevsheston-option-valuation</text>
+      <text x="360" y="278" font-size="11" fill="#6b7fa6" text-anchor="middle">Black-Scholes vs. Heston</text>
+      <text x="360" y="302" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="middle">MAR 2026</text>
     </g>
     <!-- 3 -->
-    <g class="stop" style="animation-delay:1.6s">
-      <circle cx="760" cy="212" r="16" fill="#0b1730" stroke="#3b82f6"/>
-      <text x="760" y="217" font-size="11" font-weight="700" fill="#93c5fd" text-anchor="middle">03</text>
-      <text x="760" y="150" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="middle">MAR 2026</text>
-      <text x="760" y="174" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="middle">blackscholesvsheston-option-valuation</text>
+    <g class="stop" style="animation-delay:1.3s">
+      <circle cx="600" cy="212" r="16" fill="#0f2621" stroke="#22c55e"/>
+      <text x="600" y="217" font-size="11" font-weight="700" fill="#4ade80" text-anchor="middle">03</text>
+      <text x="600" y="148" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="middle">MAR 2026</text>
+      <text x="600" y="172" font-size="13" font-weight="700" fill="#e6edf7" text-anchor="middle">unsupervised-aml-clustering-kdd</text>
     </g>
     <!-- 4 -->
-    <g class="stop" style="animation-delay:2.2s">
-      <circle cx="1080" cy="212" r="16" fill="#16123a" stroke="#8b5cf6"/>
-      <text x="1080" y="217" font-size="11" font-weight="700" fill="#a78bfa" text-anchor="middle">04</text>
-      <text x="1080" y="256" font-size="14" font-weight="700" fill="#e6edf7" text-anchor="end" dx="16">gabriel-read</text>
-      <text x="1096" y="278" font-size="11" fill="#6b7fa6" text-anchor="end">this profile</text>
-      <text x="1096" y="302" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="end">NOV 2026</text>
+    <g class="stop" style="animation-delay:1.8s">
+      <circle cx="840" cy="212" r="16" fill="#1f140b" stroke="#f97316"/>
+      <text x="840" y="217" font-size="11" font-weight="700" fill="#fb923c" text-anchor="middle">04</text>
+      <text x="840" y="256" font-size="13" font-weight="700" fill="#e6edf7" text-anchor="middle">cotizador-reservas-actuariales</text>
+      <text x="840" y="278" font-size="11" fill="#6b7fa6" text-anchor="middle">Life reserves engine</text>
+      <text x="840" y="302" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="middle">JUL 2026</text>
+    </g>
+    <!-- 5 -->
+    <g class="stop" style="animation-delay:2.3s">
+      <circle cx="1080" cy="212" r="16" fill="#0b1730" stroke="#3b82f6"/>
+      <text x="1080" y="217" font-size="11" font-weight="700" fill="#93c5fd" text-anchor="middle">05</text>
+      <text x="1096" y="148" font-size="11" letter-spacing="2" fill="#5b6b8c" text-anchor="end">OCT 2026</text>
+      <text x="1096" y="172" font-size="13" font-weight="700" fill="#e6edf7" text-anchor="end">riesgo-credito-macro</text>
     </g>
   </g>
 
   <line x1="56" y1="336" x2="1144" y2="336" stroke="#1c2947" stroke-dasharray="2 6"/>
-  <text x="56" y="358" class="mono" font-size="11" fill="#5b6b8c">4 featured repositories · Python · risk, derivatives &amp; compliance</text>
+  <text x="56" y="358" class="mono" font-size="11" fill="#5b6b8c">5 featured repositories · Python · credit risk, actuarial, derivatives &amp; compliance</text>
 </svg>
